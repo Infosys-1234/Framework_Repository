@@ -1,0 +1,1456 @@
+2025-01-22 20:32:22,779 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 20:32:25,992 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 20:32:26,638 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-22 20:32:27,966 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-22 20:32:27,979 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-22 20:32:31,714 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-22 20:32:31,823 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-22 20:32:31,989 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 20:36:03,532 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 20:36:09,661 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 20:36:10,162 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-22 20:36:11,913 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-22 20:36:11,927 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-22 20:36:13,250 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-22 20:36:13,290 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-22 20:36:14,265 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 21:06:21,338 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:06:53,502 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:08:41,528 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:10:01,302 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:10:04,543 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 21:10:04,587 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-22 21:10:06,923 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 21:11:28,470 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:11:31,019 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 21:11:31,064 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-22 21:11:33,008 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 21:12:35,533 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 21:12:38,101 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 21:12:38,132 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-22 21:12:41,778 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 22:59:58,516 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 23:00:01,439 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 23:00:01,468 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-22 23:00:05,787 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 23:00:51,492 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 23:00:53,253 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 23:00:53,729 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-22 23:00:54,397 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-22 23:00:54,435 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-22 23:00:54,780 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 23:00:56,305 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-22 23:00:56,370 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-22 23:00:57,234 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 23:00:58,103 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 23:00:58,639 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-22 23:00:59,737 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-22 23:00:59,738 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-22 23:01:02,986 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-22 23:01:03,042 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-22 23:01:03,135 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 23:05:26,333 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 23:05:28,887 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 23:05:28,914 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-22 23:05:32,465 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-22 23:05:38,912 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-22 23:05:41,485 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-22 23:05:42,048 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-22 23:05:43,185 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-22 23:05:43,193 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-22 23:05:47,135 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-22 23:05:47,228 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-22 23:05:47,333 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 15:37:33,507 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 15:37:36,172 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 15:37:36,204 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-23 15:37:36,232 - 14 Sep_Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-23 15:37:36,232 - 14 Sep_Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-23 15:37:36,723 - 14 Sep_Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-23 15:37:37,290 - 14 Sep_Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-23 15:37:39,861 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:19:31,401 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:19:34,120 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:19:34,148 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-23 16:19:34,175 - 14 Sep_Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-23 16:19:34,175 - 14 Sep_Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-23 16:19:34,667 - 14 Sep_Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-23 16:19:35,197 - 14 Sep_Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-23 16:19:37,805 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:20:53,710 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:20:56,255 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:21:19,394 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:27:46,976 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:27:49,482 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:28:12,693 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:29:06,396 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:29:08,958 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:29:11,610 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:30:22,151 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:30:24,679 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:30:27,807 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 16:34:07,809 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 16:34:10,273 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 16:34:10,330 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iPhone
+2025-01-23 16:34:10,331 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}iPhone
+2025-01-23 16:34:11,092 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 16:34:11,858 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iPhone
+2025-01-23 16:34:12,013 - 14 Sep_Automation_Framework -INFO - Product Found: {}iPhone
+2025-01-23 16:34:12,014 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}iPhone
+2025-01-23 16:34:12,022 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-01-23 16:34:12,023 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}Samsung
+2025-01-23 16:34:12,203 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 16:34:12,650 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-01-23 16:34:12,770 - 14 Sep_Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-01-23 16:34:12,771 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}Samsung
+2025-01-23 16:34:12,778 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-01-23 16:34:12,778 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}Macbook
+2025-01-23 16:34:12,853 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 16:34:13,196 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-01-23 16:34:13,272 - 14 Sep_Automation_Framework -INFO - Product Found: {}MacBook
+2025-01-23 16:34:13,272 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}Macbook
+2025-01-23 16:34:13,410 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 17:10:57,051 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:10:59,783 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:11:00,500 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 17:13:58,170 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:14:00,770 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:14:01,422 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 17:21:15,252 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:21:17,900 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:21:19,599 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:25:17,903 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:25:20,532 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:25:22,244 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:26:50,540 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:26:53,386 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:26:55,362 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:27:19,447 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:27:44,951 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:27:45,010 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:28:09,539 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:28:09,582 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:28:34,164 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:28:34,184 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:28:36,582 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 17:29:51,273 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:29:53,851 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:29:55,559 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:30:02,223 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:30:02,257 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:30:28,357 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:30:28,392 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:30:52,500 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:30:52,530 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:31:16,707 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:31:16,733 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:31:18,949 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 17:35:48,585 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 17:35:51,246 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 17:35:52,965 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:35:58,585 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:35:58,596 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:36:22,059 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:36:22,078 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:36:45,365 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:36:45,382 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:37:08,441 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:37:08,467 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 17:37:12,024 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 17:37:12,228 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 19:36:01,568 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 19:36:04,109 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 19:36:04,139 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-23 19:36:04,169 - 14 Sep_Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-23 19:36:04,169 - 14 Sep_Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-23 19:36:04,741 - 14 Sep_Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-23 19:36:05,335 - 14 Sep_Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-23 19:36:07,769 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 19:36:14,189 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 19:36:16,516 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 19:36:17,030 - 14 Sep_Automation_Framework -INFO - Click on the MyAccount link
+2025-01-23 19:36:18,127 - 14 Sep_Automation_Framework -INFO - Click on the Register link
+2025-01-23 19:36:18,138 - 14 Sep_Automation_Framework -INFO - Providing customer details....
+2025-01-23 19:36:21,648 - 14 Sep_Automation_Framework -INFO - validating expected Message....
+2025-01-23 19:36:21,724 - 14 Sep_Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-23 19:36:21,827 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 19:36:27,966 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 19:36:30,492 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 19:36:30,532 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iPhone
+2025-01-23 19:36:30,533 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}iPhone
+2025-01-23 19:36:31,372 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 19:36:32,223 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iPhone
+2025-01-23 19:36:32,401 - 14 Sep_Automation_Framework -INFO - Product Found: {}iPhone
+2025-01-23 19:36:32,401 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}iPhone
+2025-01-23 19:36:32,407 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-01-23 19:36:32,407 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}Samsung
+2025-01-23 19:36:32,583 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 19:36:32,966 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-01-23 19:36:33,087 - 14 Sep_Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-01-23 19:36:33,087 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}Samsung
+2025-01-23 19:36:33,091 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-01-23 19:36:33,093 - 14 Sep_Automation_Framework -INFO - Entering search keyword: {}Macbook
+2025-01-23 19:36:33,388 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 19:36:33,814 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-01-23 19:36:33,897 - 14 Sep_Automation_Framework -INFO - Product Found: {}MacBook
+2025-01-23 19:36:33,905 - 14 Sep_Automation_Framework -INFO - Test completed for keyword: {}Macbook
+2025-01-23 19:36:34,014 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 19:36:42,403 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 19:36:45,024 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 19:36:46,671 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 19:36:52,323 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 19:36:52,355 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 19:37:15,935 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 19:37:15,973 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 19:37:39,688 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 19:37:39,740 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 19:38:02,963 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 19:38:02,980 - 14 Sep_Automation_Framework -INFO - ***** stating TC_003_LoginDDT ******
+2025-01-23 19:38:06,643 - 14 Sep_Automation_Framework -INFO - ***** Finished TC_003_LoginDDT ******
+2025-01-23 19:38:06,820 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 20:29:46,731 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 20:29:49,526 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 20:29:49,584 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iPhone
+2025-01-23 20:29:49,619 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->iPhone
+2025-01-23 20:29:50,448 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:29:51,258 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iPhone
+2025-01-23 20:29:51,443 - 14 Sep_Automation_Framework -INFO - Product Found: {}iPhone
+2025-01-23 20:29:51,443 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:iPhone
+2025-01-23 20:29:51,458 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-01-23 20:29:51,461 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-01-23 20:29:51,657 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:29:52,048 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-01-23 20:29:52,211 - 14 Sep_Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-01-23 20:29:52,212 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-01-23 20:29:52,221 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-01-23 20:29:52,223 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-01-23 20:29:52,306 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:29:52,645 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-01-23 20:29:52,905 - 14 Sep_Automation_Framework -INFO - Product Found: {}MacBook
+2025-01-23 20:29:52,906 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-01-23 20:29:53,066 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-23 20:31:51,940 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-23 20:31:54,618 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-23 20:31:54,665 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iPhone
+2025-01-23 20:31:54,706 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->iPhone
+2025-01-23 20:31:55,438 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:31:56,445 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iPhone
+2025-01-23 20:31:56,663 - 14 Sep_Automation_Framework -INFO - Product Found: {}iPhone
+2025-01-23 20:31:56,664 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:iPhone
+2025-01-23 20:31:56,674 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-01-23 20:31:56,677 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-01-23 20:31:56,855 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:31:57,155 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-01-23 20:31:57,332 - 14 Sep_Automation_Framework -INFO - Product Found: {}iPhone
+2025-01-23 20:31:57,332 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:iphone
+2025-01-23 20:31:57,338 - 14 Sep_Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-01-23 20:31:57,339 - 14 Sep_Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-01-23 20:31:57,403 - 14 Sep_Automation_Framework -INFO - Clicking on the search button.
+2025-01-23 20:31:57,716 - 14 Sep_Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-01-23 20:31:57,813 - 14 Sep_Automation_Framework -INFO - Product Found: {}MacBook
+2025-01-23 20:31:57,814 - 14 Sep_Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-01-23 20:31:58,016 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 10:06:02,714 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 10:06:05,574 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 10:06:05,607 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-24 10:06:05,640 - 14 Sep_Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-24 10:06:05,640 - 14 Sep_Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-24 10:06:06,152 - 14 Sep_Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-24 10:06:06,683 - 14 Sep_Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-24 10:06:09,071 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 10:07:25,338 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 10:07:28,019 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 10:07:28,045 - 14 Sep_Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-24 10:07:28,078 - 14 Sep_Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-24 10:07:28,078 - 14 Sep_Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-24 10:07:28,560 - 14 Sep_Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-24 10:07:29,099 - 14 Sep_Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-24 10:07:31,495 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 17:42:26,293 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 17:42:29,117 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 17:42:29,255 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 18:37:31,248 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 18:37:38,028 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 18:37:38,168 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 18:39:06,343 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 18:39:09,110 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 18:39:09,277 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 18:40:51,198 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 18:40:54,034 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 18:40:54,248 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 18:46:39,874 - 14 Sep_Automation_Framework -INFO - Open the browser
+2025-01-24 18:46:43,739 - 14 Sep_Automation_Framework -INFO - Open the application
+2025-01-24 18:47:11,043 - 14 Sep_Automation_Framework -INFO - Close the browser
+2025-01-24 18:54:14,416 - Automation_Framework -INFO - Logger initialized
+2025-01-24 18:54:14,423 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 18:54:14,423 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 18:54:23,223 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 18:54:23,224 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 18:54:23,562 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 18:54:23,574 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 18:54:25,934 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 18:54:25,964 - Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 18:54:26,001 - Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 18:54:26,151 - Automation_Framework -INFO - Total links including images found: 102
+2025-01-24 18:54:26,152 - Automation_Framework -INFO - Filtering active links
+2025-01-24 18:54:26,885 - Automation_Framework -INFO - Total active links found: 73
+2025-01-24 18:54:27,735 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 18:54:28,511 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 18:54:28,849 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-24 18:54:29,181 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-24 18:54:29,745 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 18:54:30,057 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-24 18:54:30,553 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-24 18:54:30,872 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-24 18:54:31,199 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 18:54:31,574 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-24 18:54:31,902 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-24 18:54:32,290 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 18:54:32,607 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 18:54:32,920 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-24 18:54:33,234 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-24 18:54:33,620 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 18:54:34,092 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 18:54:34,427 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-24 18:54:34,775 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-24 18:54:35,112 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-24 18:54:35,487 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-24 18:54:35,844 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-24 18:54:36,233 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 18:54:36,572 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-24 18:54:36,900 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-24 18:54:37,266 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-24 18:54:37,609 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-24 18:54:37,995 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 18:54:38,383 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-24 18:54:38,714 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-24 18:54:39,082 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-24 18:54:39,433 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-24 18:54:39,759 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-24 18:54:40,124 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-24 18:54:40,455 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-24 18:54:40,780 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-24 18:54:41,142 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-24 18:54:41,485 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-24 18:54:41,864 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-24 18:54:42,199 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-24 18:54:42,540 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-24 18:54:42,929 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-24 18:54:43,260 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-24 18:54:43,597 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-24 18:54:43,928 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-24 18:54:44,266 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-24 18:54:44,606 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 18:54:44,947 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 18:54:45,277 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 18:54:45,591 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 18:54:45,966 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 18:54:46,293 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 18:54:46,684 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 18:54:47,017 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 18:54:49,948 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 18:54:50,282 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 18:54:50,597 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 18:54:50,859 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-24 18:54:51,128 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-24 18:54:51,385 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-24 18:54:51,642 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-24 18:54:51,967 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 18:54:52,279 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-24 18:54:52,669 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-24 18:54:53,036 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-24 18:54:53,356 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-24 18:54:53,666 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-24 18:54:54,000 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-24 18:54:54,547 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 18:54:55,068 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-24 18:54:55,606 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 18:54:56,194 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-24 18:54:56,417 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301http://www.opencart.com/
+2025-01-24 18:54:56,418 - Automation_Framework -INFO - Number of broken links: 0
+2025-01-24 18:54:56,419 - Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-24 18:54:56,451 - Automation_Framework -INFO - Closing the browser
+2025-01-24 18:54:56,585 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:03:05,388 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:03:05,397 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:03:05,397 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:03:16,175 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:03:16,177 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:03:16,512 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:03:16,523 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:03:19,275 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:03:19,293 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:03:19,408 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:04:32,462 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:04:32,466 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:04:32,466 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:04:41,046 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:04:41,048 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:04:41,382 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:04:41,395 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:04:45,722 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:04:45,748 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:04:45,874 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:04:45,900 - Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 19:04:45,940 - Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 19:05:49,932 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:05:49,936 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:05:49,936 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:05:57,411 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:05:57,412 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:05:57,746 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:05:57,757 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:06:00,245 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:06:00,257 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:06:00,361 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:06:00,379 - Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 19:06:00,411 - Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 19:08:23,169 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:08:23,176 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:08:23,176 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:08:30,967 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:08:30,968 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:08:31,298 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:08:31,313 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:08:33,898 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:08:33,913 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:08:34,026 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:08:34,052 - Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 19:08:34,088 - Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 19:09:28,584 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:09:28,591 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:09:28,591 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:09:37,427 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:09:37,428 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:09:37,755 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:09:37,766 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:09:40,214 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:09:40,246 - Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 19:09:40,287 - Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 19:09:40,433 - Automation_Framework -INFO - Total links including images found: 102
+2025-01-24 19:09:40,434 - Automation_Framework -INFO - Filtering active links
+2025-01-24 19:09:41,174 - Automation_Framework -INFO - Total active links found: 73
+2025-01-24 19:09:41,970 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 19:09:42,559 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 19:09:42,896 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-24 19:09:43,254 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-24 19:09:43,809 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 19:09:44,086 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-24 19:09:44,579 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-24 19:09:44,964 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-24 19:09:45,380 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 19:09:45,728 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-24 19:09:46,053 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-24 19:09:46,389 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 19:09:46,706 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 19:09:47,048 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-24 19:09:47,401 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-24 19:09:47,728 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 19:09:48,218 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 19:09:48,548 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-24 19:09:48,883 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-24 19:09:49,222 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-24 19:09:49,566 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-24 19:09:49,937 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-24 19:09:50,316 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 19:09:50,647 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-24 19:09:51,021 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-24 19:09:51,342 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-24 19:09:51,740 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-24 19:09:52,091 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 19:09:52,429 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-24 19:09:52,780 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-24 19:09:53,128 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-24 19:09:53,546 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-24 19:09:53,874 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-24 19:09:54,240 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-24 19:09:54,580 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-24 19:09:54,933 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-24 19:09:55,379 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-24 19:09:56,022 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-24 19:09:56,360 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-24 19:09:56,750 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-24 19:09:57,084 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-24 19:09:57,429 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-24 19:09:57,761 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-24 19:09:58,101 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-24 19:09:58,449 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-24 19:09:58,783 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-24 19:09:59,136 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 19:09:59,479 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 19:09:59,793 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 19:10:00,131 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 19:10:00,464 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 19:10:00,781 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 19:10:01,114 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 19:10:01,838 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 19:10:02,890 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 19:10:03,448 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 19:10:04,001 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 19:10:04,408 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-24 19:10:04,849 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-24 19:10:05,199 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-24 19:10:05,488 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-24 19:10:05,913 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 19:10:06,232 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-24 19:10:06,607 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-24 19:10:06,949 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-24 19:10:07,274 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-24 19:10:07,660 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-24 19:10:07,979 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-24 19:10:08,532 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 19:10:09,120 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-24 19:10:09,802 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 19:10:10,441 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-24 19:10:11,593 - Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301http://www.opencart.com/
+2025-01-24 19:10:11,594 - Automation_Framework -INFO - Number of broken links: 0
+2025-01-24 19:10:11,597 - Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-24 19:10:11,641 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:10:11,768 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:11:46,537 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:11:46,544 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:11:46,545 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:11:54,860 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:11:54,862 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:11:55,191 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:11:55,201 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:11:57,691 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:11:57,725 - Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-24 19:11:57,765 - Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-24 19:11:57,766 - Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-24 19:11:58,311 - Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-24 19:11:58,859 - Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-24 19:12:01,183 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:12:01,325 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 19:19:58,643 - Automation_Framework -INFO - Logger initialized
+2025-01-24 19:19:58,649 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 19:19:58,649 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 19:20:07,766 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 19:20:07,769 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 19:20:08,097 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 19:20:08,110 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 19:20:10,498 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 19:21:23,808 - Automation_Framework -INFO - Closing the browser
+2025-01-24 19:21:23,954 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:12:10,238 - Automation_Framework -INFO - Logger initialized
+2025-01-24 20:12:10,246 - Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 20:12:10,247 - Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 20:12:20,910 - Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:12:20,911 - Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:12:21,239 - Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:12:21,248 - Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:12:23,932 - Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:13:37,054 - Automation_Framework -INFO - Closing the browser
+2025-01-24 20:13:37,248 - Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:30:51,409 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-24 20:30:51,415 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 20:30:51,415 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 20:31:00,136 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:31:00,137 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:31:00,473 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:31:00,483 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:31:03,074 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:31:03,129 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 20:31:03,184 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 20:31:03,352 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-24 20:31:03,353 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-24 20:31:04,074 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-01-24 20:31:07,716 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 20:31:08,346 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 20:31:08,693 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-24 20:31:09,041 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-24 20:31:09,599 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 20:31:09,869 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-24 20:31:10,440 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-24 20:31:10,780 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-24 20:31:11,131 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 20:31:11,436 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-24 20:31:11,757 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-24 20:31:12,089 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 20:31:12,427 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 20:31:13,022 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-24 20:31:13,378 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-24 20:31:13,758 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 20:31:14,102 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 20:31:14,416 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-24 20:31:14,754 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-24 20:31:15,095 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-24 20:31:15,439 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-24 20:31:15,758 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-24 20:31:16,093 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 20:31:16,408 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-24 20:31:16,740 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-24 20:31:17,057 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-24 20:31:17,381 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-24 20:31:17,731 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 20:31:18,083 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-24 20:31:18,394 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-24 20:31:18,726 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-24 20:31:19,053 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-24 20:31:19,362 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-24 20:31:19,689 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-24 20:31:20,013 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-24 20:31:20,348 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-24 20:31:20,688 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-24 20:31:21,030 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-24 20:31:21,412 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-24 20:31:21,737 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-24 20:31:22,170 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-24 20:31:22,491 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-24 20:31:22,808 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-24 20:31:23,132 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-24 20:31:23,446 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-24 20:31:23,796 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-24 20:31:24,126 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 20:31:24,462 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 20:31:24,792 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 20:31:25,125 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 20:31:25,457 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 20:31:25,823 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 20:31:26,151 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 20:31:26,476 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 20:31:26,806 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 20:31:27,178 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 20:31:27,505 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 20:31:27,798 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-24 20:31:28,057 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-24 20:31:28,300 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-24 20:31:28,552 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-24 20:31:28,870 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 20:31:29,185 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-24 20:31:29,488 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-24 20:31:29,805 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-24 20:31:30,130 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-24 20:31:30,454 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-24 20:31:30,828 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-24 20:31:31,398 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 20:31:31,938 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-24 20:31:32,461 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 20:31:33,150 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-24 20:31:33,374 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301http://www.opencart.com/
+2025-01-24 20:31:33,375 - 14 Sep Automation_Framework -INFO - Number of broken links: 0
+2025-01-24 20:31:33,378 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-24 20:31:33,425 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-24 20:31:33,560 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:38:40,565 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-24 20:38:40,577 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 20:38:40,578 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 20:38:49,326 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:38:49,328 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:38:49,660 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:38:49,675 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:38:52,256 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:38:52,297 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-24 20:38:52,333 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-24 20:38:52,513 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-24 20:38:52,513 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-24 20:38:53,220 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-01-24 20:38:53,778 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 20:38:54,428 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 20:38:54,830 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-24 20:38:55,201 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-24 20:38:55,757 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 20:38:56,076 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-24 20:38:56,625 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-24 20:38:57,015 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-24 20:38:57,377 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 20:38:57,691 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-24 20:38:58,034 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-24 20:38:58,426 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-24 20:38:58,750 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 20:38:59,076 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-24 20:38:59,405 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-24 20:38:59,922 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-24 20:39:00,280 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 20:39:00,648 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-24 20:39:01,070 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-24 20:39:01,513 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-24 20:39:02,082 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-24 20:39:02,556 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-24 20:39:02,962 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-24 20:39:03,369 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-24 20:39:03,692 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-24 20:39:04,098 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-24 20:39:04,630 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-24 20:39:05,055 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 20:39:05,383 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-24 20:39:05,708 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-24 20:39:06,080 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-24 20:39:06,463 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-24 20:39:06,814 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-24 20:39:07,158 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-24 20:39:07,470 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-24 20:39:07,857 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-24 20:39:08,275 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-24 20:39:08,617 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-24 20:39:08,956 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-24 20:39:09,330 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-24 20:39:09,653 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-24 20:39:09,985 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-24 20:39:10,311 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-24 20:39:10,629 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-24 20:39:10,999 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-24 20:39:11,326 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-24 20:39:11,724 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-24 20:39:12,055 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 20:39:12,396 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-24 20:39:12,787 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 20:39:13,115 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-24 20:39:13,463 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 20:39:13,802 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-24 20:39:14,179 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 20:39:14,502 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-24 20:39:14,901 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 20:39:15,243 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-24 20:39:15,797 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-24 20:39:16,078 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-24 20:39:16,341 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-24 20:39:16,593 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-24 20:39:16,981 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-24 20:39:17,296 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-24 20:39:17,684 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-24 20:39:18,012 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-24 20:39:18,400 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-24 20:39:18,783 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-24 20:39:19,148 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-24 20:39:19,691 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-24 20:39:20,200 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-24 20:39:20,839 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-24 20:39:21,514 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-24 20:39:21,712 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301 http://www.opencart.com/
+2025-01-24 20:39:21,713 - 14 Sep Automation_Framework -INFO - Number of broken links: 0
+2025-01-24 20:39:21,722 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-24 20:39:21,840 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-24 20:39:21,990 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:39:22,008 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-24 20:39:22,009 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 20:39:22,009 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 20:39:30,146 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:39:30,150 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:39:30,482 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:39:30,491 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:39:34,758 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:39:34,793 - 14 Sep Automation_Framework -INFO - ***** Startign TC_02_LoginTest
+2025-01-24 20:39:34,801 - 14 Sep Automation_Framework -INFO - Navigating to the Home Page.
+2025-01-24 20:39:34,801 - 14 Sep Automation_Framework -INFO - Clicking on 'My Account'.
+2025-01-24 20:39:35,555 - 14 Sep Automation_Framework -INFO - Clicking on 'Login'.
+2025-01-24 20:39:36,185 - 14 Sep Automation_Framework -INFO - Navigating to the Login Page.
+2025-01-24 20:39:38,647 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-24 20:39:38,749 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:40:00,524 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-24 20:40:00,527 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-24 20:40:00,537 - 14 Sep Automation_Framework -INFO - Setting up the browser: firefox
+2025-01-24 20:40:00,538 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-24 20:40:00,538 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-24 20:40:00,538 - 14 Sep Automation_Framework -INFO - Launching Firefox browser
+2025-01-24 20:40:06,251 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:40:06,261 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:40:06,782 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:40:06,802 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:40:09,514 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-24 20:40:09,517 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-24 20:40:10,049 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-24 20:40:10,061 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-24 20:40:12,920 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:40:13,115 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-24 20:40:13,613 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-24 20:40:13,976 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-24 20:40:14,457 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-24 20:40:14,467 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-24 20:40:14,472 - 14 Sep Automation_Framework -INFO - Generated random string: aCGyx
+2025-01-24 20:40:14,652 - 14 Sep Automation_Framework -INFO - Generated random string: tBYFo
+2025-01-24 20:40:14,759 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: nZeR592
+2025-01-24 20:40:14,834 - 14 Sep Automation_Framework -INFO - Generated random number: 7237826071
+2025-01-24 20:40:14,930 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: KMIt120
+2025-01-24 20:40:15,571 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-24 20:40:15,575 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-24 20:40:15,577 - 14 Sep Automation_Framework -INFO - Generated random string: GygnD
+2025-01-24 20:40:16,025 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-24 20:40:16,154 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-24 20:40:16,201 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-24 20:40:16,490 - 14 Sep Automation_Framework -INFO - Generated random string: IkFIG
+2025-01-24 20:40:16,755 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: BVJp233
+2025-01-24 20:40:16,928 - 14 Sep Automation_Framework -INFO - Generated random number: 1557136843
+2025-01-24 20:40:17,059 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: RTuZ281
+2025-01-24 20:40:17,305 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-24 20:40:19,505 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-24 20:40:19,604 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-24 20:40:19,608 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-24 20:40:19,697 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 14:22:59,746 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 14:22:59,752 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 14:22:59,752 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 14:23:03,171 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 14:23:03,172 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 14:23:03,217 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 14:23:03,227 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 14:23:05,823 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 14:23:05,851 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-31 14:23:05,935 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-31 14:23:06,014 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-31 14:23:06,014 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-31 14:23:07,594 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-01-31 14:23:09,443 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-31 14:23:11,059 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-31 14:23:12,049 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-31 14:23:12,958 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-31 14:23:14,738 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-31 14:23:15,832 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-31 14:23:17,200 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-31 14:23:18,293 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-31 14:23:19,418 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-31 14:23:20,440 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-31 14:23:21,930 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-31 14:23:23,025 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-31 14:23:24,184 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-31 14:23:25,353 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-31 14:23:26,800 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-31 14:23:27,693 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-31 14:23:28,504 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-31 14:23:29,343 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-31 14:23:30,376 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-31 14:23:31,191 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-31 14:23:32,218 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-31 14:23:33,240 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-31 14:23:34,261 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-31 14:23:35,183 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-31 14:23:36,301 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-31 14:23:37,235 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-31 14:23:38,360 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-31 14:23:39,388 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-31 14:23:40,619 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-31 14:23:41,642 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-31 14:23:42,583 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-31 14:23:43,787 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-31 14:23:45,232 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-31 14:23:46,410 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-31 14:23:47,376 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-31 14:23:48,595 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-31 14:23:49,409 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-31 14:23:50,340 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-31 14:23:51,670 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-31 14:23:52,701 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-31 14:23:53,616 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-31 14:23:54,743 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-31 14:23:55,671 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-31 14:23:56,781 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-31 14:23:57,591 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-31 14:23:58,458 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-31 14:23:59,841 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-31 14:24:00,683 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-31 14:24:01,605 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-31 14:24:02,627 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-31 14:24:03,444 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-31 14:24:04,777 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-31 14:24:05,835 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-31 14:24:06,625 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-31 14:24:07,825 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-31 14:24:08,878 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-31 14:24:09,882 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-31 14:24:10,476 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-31 14:24:11,064 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-31 14:24:11,664 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-31 14:24:12,262 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-31 14:24:13,050 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-31 14:24:13,919 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-31 14:24:14,791 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-31 14:24:16,144 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-31 14:24:17,040 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-31 14:24:18,195 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-31 14:24:19,227 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-31 14:24:21,062 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-31 14:24:22,715 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-31 14:24:24,543 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-31 14:24:26,279 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-31 14:24:26,514 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301 http://www.opencart.com/
+2025-01-31 14:24:26,515 - 14 Sep Automation_Framework -INFO - Number of broken links: 0
+2025-01-31 14:24:26,516 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-31 14:24:26,528 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 14:24:27,031 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 14:46:32,063 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 14:46:32,069 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 14:46:32,070 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 14:46:34,913 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 14:46:34,914 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 14:46:34,961 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 14:46:34,972 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 14:46:37,994 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 14:46:38,019 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-31 14:46:38,061 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-31 14:46:38,141 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-31 14:46:38,142 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-31 14:46:38,935 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 14:47:48,501 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 14:47:48,506 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 14:47:48,506 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 14:47:50,125 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 14:47:50,126 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 14:47:50,171 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 14:47:50,177 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 14:47:52,025 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 14:47:52,055 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 14:47:52,261 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 14:47:52,266 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 14:47:52,267 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 14:47:52,267 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 14:47:53,387 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 14:47:53,388 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 14:47:53,437 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 14:47:53,441 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 14:47:55,848 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 14:47:55,855 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-31 14:47:55,873 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-31 14:47:55,908 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-31 14:47:55,909 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-31 14:47:56,540 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-01-31 14:47:57,551 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-31 14:47:58,926 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-31 14:47:59,792 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-31 14:48:00,569 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-31 14:48:02,457 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-31 14:48:03,494 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-31 14:48:04,741 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-31 14:48:05,675 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-31 14:48:06,534 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-31 14:48:07,329 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-01-31 14:48:08,156 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-01-31 14:48:09,339 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-01-31 14:48:10,168 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-31 14:48:10,966 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-01-31 14:48:12,127 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-01-31 14:48:13,031 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-01-31 14:48:13,899 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-31 14:48:14,749 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-01-31 14:48:15,575 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-01-31 14:48:16,389 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-01-31 14:48:17,268 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-01-31 14:48:18,098 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-01-31 14:48:18,964 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-01-31 14:48:19,779 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-01-31 14:48:20,637 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-01-31 14:48:21,420 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-01-31 14:48:22,242 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-01-31 14:48:23,046 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-31 14:48:24,309 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-01-31 14:48:25,095 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-01-31 14:48:25,946 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-01-31 14:48:26,791 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-01-31 14:48:28,040 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-01-31 14:48:29,234 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-01-31 14:48:30,415 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-01-31 14:48:31,198 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-01-31 14:48:32,078 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-01-31 14:48:32,889 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-01-31 14:48:33,655 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-01-31 14:48:34,450 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-01-31 14:48:35,659 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-01-31 14:48:36,528 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-01-31 14:48:37,343 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-01-31 14:48:38,518 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-01-31 14:48:39,305 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-01-31 14:48:40,290 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-01-31 14:48:41,098 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-01-31 14:48:41,898 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-31 14:48:42,556 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-01-31 14:48:43,327 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-31 14:48:44,160 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-01-31 14:48:45,024 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-31 14:48:45,837 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-01-31 14:48:46,701 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-31 14:48:47,554 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-01-31 14:48:48,311 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-31 14:48:49,088 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-01-31 14:48:49,690 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-01-31 14:48:50,508 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-01-31 14:48:51,123 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-01-31 14:48:52,005 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-01-31 14:48:52,848 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-31 14:48:53,695 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-01-31 14:48:54,488 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/sitemap
+2025-01-31 14:48:55,357 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+2025-01-31 14:48:56,536 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/voucher
+2025-01-31 14:48:57,332 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=affiliate/login
+2025-01-31 14:48:58,551 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/special
+2025-01-31 14:48:59,916 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-31 14:49:01,309 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/order
+2025-01-31 14:49:03,184 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-31 14:49:04,939 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/newsletter
+2025-01-31 14:49:05,012 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 301 http://www.opencart.com/
+2025-01-31 14:49:05,012 - 14 Sep Automation_Framework -INFO - Number of broken links: 0
+2025-01-31 14:49:05,013 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links completed
+2025-01-31 14:49:05,017 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 14:49:05,206 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 15:08:06,039 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 15:08:06,043 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 15:08:06,043 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 15:08:07,683 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 15:08:07,683 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 15:08:07,721 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 15:08:07,728 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 15:08:10,212 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 15:08:10,230 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 15:08:10,443 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 15:09:14,789 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 15:09:14,792 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 15:09:14,793 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 15:09:16,433 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 15:09:16,433 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 15:09:16,471 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 15:09:16,474 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 15:09:18,645 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 15:09:18,753 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-31 15:09:19,352 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-31 15:09:19,366 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-31 15:09:19,368 - 14 Sep Automation_Framework -INFO - Generated random string: czPSe
+2025-01-31 15:09:19,443 - 14 Sep Automation_Framework -INFO - Generated random string: qcFjS
+2025-01-31 15:09:19,514 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: XSox595
+2025-01-31 15:09:19,602 - 14 Sep Automation_Framework -INFO - Generated random number: 2003243173
+2025-01-31 15:09:19,680 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: NXKU679
+2025-01-31 15:09:20,720 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-31 15:09:20,760 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-31 15:09:20,763 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 15:09:20,971 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 15:13:17,634 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 15:13:17,637 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 15:13:17,639 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 15:13:22,788 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 15:13:22,788 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 15:13:22,837 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 15:13:22,845 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 15:13:24,950 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 15:13:24,966 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-01-31 15:13:24,984 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-01-31 15:13:25,040 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-01-31 15:13:25,040 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-01-31 15:13:25,553 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-01-31 15:13:26,986 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-01-31 15:13:28,451 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-01-31 15:13:29,228 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/register
+2025-01-31 15:13:30,114 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/login
+2025-01-31 15:13:31,974 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-01-31 15:13:32,797 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-01-31 15:13:34,516 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-01-31 15:13:35,274 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=common/home
+2025-01-31 15:13:56,874 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 15:13:56,877 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 15:13:56,877 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 15:13:58,469 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 15:13:58,469 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 15:13:58,517 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 15:13:58,530 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 15:14:00,089 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 15:14:00,205 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-31 15:14:01,173 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-31 15:14:01,177 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-31 15:14:01,178 - 14 Sep Automation_Framework -INFO - Generated random string: uKtua
+2025-01-31 15:14:01,266 - 14 Sep Automation_Framework -INFO - Generated random string: kJblm
+2025-01-31 15:14:01,335 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: zJll011
+2025-01-31 15:14:01,427 - 14 Sep Automation_Framework -INFO - Generated random number: 3547952560
+2025-01-31 15:14:01,501 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: klzz309
+2025-01-31 15:14:02,622 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-31 15:14:02,679 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-31 15:14:02,681 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 15:14:02,899 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 16:31:57,786 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 16:31:57,789 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 16:31:57,795 - 14 Sep Automation_Framework -INFO - Setting up the browser: edge
+2025-01-31 16:31:57,795 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 16:31:57,795 - 14 Sep Automation_Framework -INFO - Launching Edge browser
+2025-01-31 16:31:57,797 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 16:32:01,780 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 16:32:01,780 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 16:32:01,782 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 16:32:01,782 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 16:32:01,841 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 16:32:01,857 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 16:32:01,874 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 16:32:01,894 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 16:33:17,104 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 16:33:17,393 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-31 16:33:21,332 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-31 16:33:21,337 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-31 16:33:21,338 - 14 Sep Automation_Framework -INFO - Generated random string: SnSvs
+2025-01-31 16:33:21,541 - 14 Sep Automation_Framework -INFO - Generated random string: YtZtJ
+2025-01-31 16:33:21,710 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: SGas567
+2025-01-31 16:33:21,893 - 14 Sep Automation_Framework -INFO - Generated random number: 8570801197
+2025-01-31 16:33:22,102 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: duCM210
+2025-01-31 16:33:28,367 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-31 16:33:28,504 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-31 16:33:28,510 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 16:33:30,041 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 16:34:11,765 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 16:34:11,768 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-01-31 16:34:11,774 - 14 Sep Automation_Framework -INFO - Setting up the browser: firefox
+2025-01-31 16:34:11,774 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-01-31 16:34:11,774 - 14 Sep Automation_Framework -INFO - Launching Firefox browser
+2025-01-31 16:34:11,775 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-01-31 16:34:14,660 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-01-31 16:34:14,661 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-01-31 16:34:14,725 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-01-31 16:34:14,736 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-01-31 16:34:17,742 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 16:34:18,002 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-31 16:34:18,938 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-31 16:34:18,951 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-31 16:34:18,957 - 14 Sep Automation_Framework -INFO - Generated random string: oxrXO
+2025-01-31 16:34:19,233 - 14 Sep Automation_Framework -INFO - Generated random string: ngSnG
+2025-01-31 16:34:19,353 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: XmuJ923
+2025-01-31 16:34:19,450 - 14 Sep Automation_Framework -INFO - Generated random number: 9496667070
+2025-01-31 16:34:19,554 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: TEby492
+2025-01-31 16:34:21,338 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-31 16:34:21,397 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-31 16:34:21,403 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 16:34:21,760 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-01-31 16:34:32,761 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-01-31 16:34:32,942 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-01-31 16:34:33,922 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-01-31 16:34:33,923 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-01-31 16:34:33,925 - 14 Sep Automation_Framework -INFO - Generated random string: annZH
+2025-01-31 16:34:34,087 - 14 Sep Automation_Framework -INFO - Generated random string: ZWKNb
+2025-01-31 16:34:34,292 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: gfHY765
+2025-01-31 16:34:34,495 - 14 Sep Automation_Framework -INFO - Generated random number: 2095220470
+2025-01-31 16:34:34,723 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: MNAV046
+2025-01-31 16:34:36,742 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-01-31 16:34:36,848 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-01-31 16:34:36,852 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-01-31 16:34:37,396 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-02-01 15:14:12,727 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-02-01 15:14:12,735 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-02-01 15:14:12,735 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-02-01 15:14:14,303 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-02-01 15:14:14,303 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-02-01 15:14:14,337 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-02-01 15:14:14,343 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-02-01 15:14:16,344 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-02-01 15:14:16,467 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-02-01 15:14:17,104 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-02-01 15:14:17,118 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-02-01 15:14:17,120 - 14 Sep Automation_Framework -INFO - Generated random string: GnnRn
+2025-02-01 15:14:17,207 - 14 Sep Automation_Framework -INFO - Generated random string: aveCg
+2025-02-01 15:14:17,272 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: oZis491
+2025-02-01 15:14:17,354 - 14 Sep Automation_Framework -INFO - Generated random number: 9567915495
+2025-02-01 15:14:17,424 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: TGTo419
+2025-02-01 15:14:18,412 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-02-01 15:14:18,446 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-02-01 15:14:18,450 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-02-01 15:14:18,658 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-02-01 16:25:21,456 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-02-01 16:25:21,464 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-02-01 16:25:21,464 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-02-01 16:25:26,391 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-02-01 16:25:26,392 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-02-01 16:25:26,443 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-02-01 16:25:26,454 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-02-01 16:25:28,990 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-02-01 16:25:29,021 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-02-01 16:25:29,093 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-02-01 16:25:29,402 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-01 16:25:30,152 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-02-01 16:25:30,292 - 14 Sep Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-02-01 16:25:30,294 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-02-01 16:25:30,304 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-02-01 16:25:30,306 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-02-01 16:25:30,677 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-01 16:25:31,702 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-02-01 16:25:31,840 - 14 Sep Automation_Framework -INFO - Product Found: {}iPhone
+2025-02-01 16:25:31,841 - 14 Sep Automation_Framework -INFO - Test completed for keyword:iphone
+2025-02-01 16:25:31,851 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-02-01 16:25:31,853 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-02-01 16:25:32,264 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-01 16:25:33,029 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-02-01 16:25:33,155 - 14 Sep Automation_Framework -INFO - Product Found: {}MacBook
+2025-02-01 16:25:33,156 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-02-01 16:25:33,164 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-02-01 16:25:33,812 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-02-09 12:38:45,375 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-02-09 12:38:45,380 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-02-09 12:38:45,389 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-02-09 12:38:45,389 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-02-09 12:38:45,389 - 14 Sep Automation_Framework -INFO - Setting up the browser: firefox
+2025-02-09 12:38:45,396 - 14 Sep Automation_Framework -INFO - Launching Firefox browser
+2025-02-09 12:38:50,058 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-02-09 12:38:50,059 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-02-09 12:38:50,120 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-02-09 12:38:50,134 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-02-09 12:38:51,112 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-02-09 12:38:52,579 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-02-09 12:38:53,237 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-02-09 12:38:53,259 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-02-09 12:38:53,261 - 14 Sep Automation_Framework -INFO - Generated random string: QpJbE
+2025-02-09 12:38:53,383 - 14 Sep Automation_Framework -INFO - Generated random string: RESdh
+2025-02-09 12:38:53,552 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: fxMw738
+2025-02-09 12:38:53,678 - 14 Sep Automation_Framework -INFO - Generated random number: 4835760785
+2025-02-09 12:38:53,786 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: qnew910
+2025-02-09 12:38:54,290 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-02-09 12:38:54,291 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-02-09 12:38:54,653 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-02-09 12:38:54,664 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-02-09 12:38:55,223 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-02-09 12:38:55,291 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-02-09 12:38:55,302 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-02-09 12:38:55,753 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-02-09 12:38:56,743 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-02-09 12:38:57,026 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-02-09 12:38:58,034 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-02-09 12:38:58,036 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-02-09 12:38:58,037 - 14 Sep Automation_Framework -INFO - Generated random string: yYoNI
+2025-02-09 12:38:58,165 - 14 Sep Automation_Framework -INFO - Generated random string: AxbWk
+2025-02-09 12:38:58,212 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: lZOG170
+2025-02-09 12:38:58,274 - 14 Sep Automation_Framework -INFO - Generated random number: 8592309041
+2025-02-09 12:38:58,313 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: olkS451
+2025-02-09 12:38:59,442 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-02-09 12:38:59,471 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-02-09 12:38:59,474 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-02-09 12:39:01,114 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-02-09 12:39:30,061 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-02-09 12:39:30,068 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-02-09 12:39:30,068 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-02-09 12:39:32,810 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-02-09 12:39:32,811 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-02-09 12:39:32,858 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-02-09 12:39:32,866 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-02-09 12:39:35,641 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-02-09 12:39:35,681 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-02-09 12:39:35,752 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-02-09 12:39:35,929 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-09 12:39:36,550 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-02-09 12:39:36,701 - 14 Sep Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-02-09 12:39:36,702 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-02-09 12:39:36,711 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-02-09 12:39:36,713 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-02-09 12:39:36,987 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-09 12:39:37,667 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-02-09 12:39:37,792 - 14 Sep Automation_Framework -INFO - Product Found: {}iPhone
+2025-02-09 12:39:37,793 - 14 Sep Automation_Framework -INFO - Test completed for keyword:iphone
+2025-02-09 12:39:37,803 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-02-09 12:39:37,805 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-02-09 12:39:38,138 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-02-09 12:39:39,102 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-02-09 12:39:39,202 - 14 Sep Automation_Framework -INFO - Product Found: {}MacBook
+2025-02-09 12:39:39,202 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-02-09 12:39:39,207 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-02-09 12:39:39,740 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-03-05 14:31:23,832 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-03-05 14:31:23,836 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-03-05 14:31:23,842 - 14 Sep Automation_Framework -INFO - Setting up the browser: firefox
+2025-03-05 14:31:23,842 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-03-05 14:31:23,843 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-03-05 14:31:23,842 - 14 Sep Automation_Framework -INFO - Launching Firefox browser
+2025-03-05 14:31:30,523 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-03-05 14:31:30,524 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-03-05 14:31:30,612 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-03-05 14:31:30,621 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-03-05 14:31:32,196 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-03-05 14:31:32,434 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-03-05 14:31:32,923 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-03-05 14:31:32,930 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-03-05 14:31:32,932 - 14 Sep Automation_Framework -INFO - Generated random string: qtUWZ
+2025-03-05 14:31:33,043 - 14 Sep Automation_Framework -INFO - Generated random string: zyCEu
+2025-03-05 14:31:33,144 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: IrPQ909
+2025-03-05 14:31:33,239 - 14 Sep Automation_Framework -INFO - Generated random number: 8003468787
+2025-03-05 14:31:33,314 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: Egrn028
+2025-03-05 14:31:34,510 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-03-05 14:31:34,547 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-03-05 14:31:34,549 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-03-05 14:31:34,844 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-03-05 14:32:12,951 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-03-05 14:32:12,956 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-03-05 14:32:12,956 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-03-05 14:32:15,288 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-03-05 14:32:15,288 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-03-05 14:32:15,327 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-03-05 14:32:15,333 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-03-05 14:32:16,434 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-03-05 14:32:16,454 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-03-05 14:32:16,571 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-03-05 14:32:16,731 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-05 14:32:17,153 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-03-05 14:32:17,256 - 14 Sep Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-03-05 14:32:17,256 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-03-05 14:32:17,263 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-03-05 14:32:17,264 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-03-05 14:32:17,372 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-05 14:32:17,993 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-03-05 14:32:18,036 - 14 Sep Automation_Framework -INFO - Product Found: {}iPhone
+2025-03-05 14:32:18,037 - 14 Sep Automation_Framework -INFO - Test completed for keyword:iphone
+2025-03-05 14:32:18,040 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-03-05 14:32:18,040 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-03-05 14:32:18,121 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-05 14:32:19,403 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-03-05 14:32:19,471 - 14 Sep Automation_Framework -INFO - Product Found: {}MacBook
+2025-03-05 14:32:19,471 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-03-05 14:32:19,476 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-03-05 14:32:19,729 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-03-29 19:46:13,036 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-03-29 19:46:13,054 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-03-29 19:46:13,080 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-03-29 19:46:19,796 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-03-29 19:46:19,797 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-03-29 19:46:19,902 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-03-29 19:46:19,916 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-03-29 19:46:22,425 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-03-29 19:46:22,470 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-03-29 19:46:22,570 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-03-29 19:46:22,793 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-29 19:46:23,376 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-03-29 19:46:23,456 - 14 Sep Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-03-29 19:46:23,456 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-03-29 19:46:23,462 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-03-29 19:46:23,463 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-03-29 19:46:23,642 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-29 19:46:24,214 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-03-29 19:46:24,352 - 14 Sep Automation_Framework -INFO - Product Found: {}iPhone
+2025-03-29 19:46:24,353 - 14 Sep Automation_Framework -INFO - Test completed for keyword:iphone
+2025-03-29 19:46:24,360 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-03-29 19:46:24,361 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-03-29 19:46:24,588 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-03-29 19:46:25,358 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-03-29 19:46:25,451 - 14 Sep Automation_Framework -INFO - Product Found: {}MacBook
+2025-03-29 19:46:25,451 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-03-29 19:46:25,459 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-03-29 19:46:26,015 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-09-20 14:51:10,355 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-09-20 14:51:10,360 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-09-20 14:51:10,360 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-09-20 14:51:18,162 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-09-20 14:51:18,163 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-09-20 14:51:18,197 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-09-20 14:51:18,204 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-09-20 14:51:19,493 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-09-20 14:51:19,555 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Samsung
+2025-09-20 14:51:19,595 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Samsung
+2025-09-20 14:51:19,761 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-09-20 14:51:20,128 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Samsung
+2025-09-20 14:51:20,184 - 14 Sep Automation_Framework -INFO - Product Found: {}Samsung SyncMaster 941BW
+2025-09-20 14:51:20,184 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Samsung
+2025-09-20 14:51:20,188 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->iphone
+2025-09-20 14:51:20,189 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->iphone
+2025-09-20 14:51:20,266 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-09-20 14:51:20,626 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}iphone
+2025-09-20 14:51:20,664 - 14 Sep Automation_Framework -INFO - Product Found: {}iPhone
+2025-09-20 14:51:20,664 - 14 Sep Automation_Framework -INFO - Test completed for keyword:iphone
+2025-09-20 14:51:20,666 - 14 Sep Automation_Framework -INFO - Starting testSearchFunctionality with keyword -->Macbook
+2025-09-20 14:51:20,668 - 14 Sep Automation_Framework -INFO - Entering search keyword:-->Macbook
+2025-09-20 14:51:20,756 - 14 Sep Automation_Framework -INFO - Clicking on the search button.
+2025-09-20 14:51:21,143 - 14 Sep Automation_Framework -INFO - Verifying that the product is displayed for keyword: {}Macbook
+2025-09-20 14:51:21,175 - 14 Sep Automation_Framework -INFO - Product Found: {}MacBook
+2025-09-20 14:51:21,176 - 14 Sep Automation_Framework -INFO - Test completed for keyword:Macbook
+2025-09-20 14:51:21,178 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-09-20 14:51:21,376 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-09-20 14:51:44,014 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-09-20 14:51:44,020 - 14 Sep Automation_Framework -INFO - Setting up the browser: firefox
+2025-09-20 14:51:44,015 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-09-20 14:51:44,021 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-09-20 14:51:44,021 - 14 Sep Automation_Framework -INFO - Launching Firefox browser
+2025-09-20 14:51:44,021 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-09-20 14:51:45,516 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-09-20 14:51:45,517 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-09-20 14:51:45,558 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-09-20 14:51:45,571 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-09-20 14:51:47,742 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-09-20 14:51:47,977 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-09-20 14:51:48,541 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-09-20 14:51:48,559 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-09-20 14:51:48,612 - 14 Sep Automation_Framework -INFO - Generated random string: ZEryT
+2025-09-20 14:51:48,684 - 14 Sep Automation_Framework -INFO - Generated random string: hXmRx
+2025-09-20 14:51:48,750 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: itWQ792
+2025-09-20 14:51:48,823 - 14 Sep Automation_Framework -INFO - Generated random number: 6856516026
+2025-09-20 14:51:48,918 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: vAxL104
+2025-09-20 14:51:50,097 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-09-20 14:51:50,139 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-09-20 14:51:50,142 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-09-20 14:51:50,300 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-09-20 14:51:51,361 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-09-20 14:51:51,361 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-09-20 14:51:51,689 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-09-20 14:51:51,702 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-09-20 14:51:53,715 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-09-20 14:51:53,977 - 14 Sep Automation_Framework -INFO - Click on the MyAccount link
+2025-09-20 14:51:54,619 - 14 Sep Automation_Framework -INFO - Click on the Register link
+2025-09-20 14:51:54,620 - 14 Sep Automation_Framework -INFO - Providing customer details....
+2025-09-20 14:51:54,620 - 14 Sep Automation_Framework -INFO - Generated random string: GwVRw
+2025-09-20 14:51:54,672 - 14 Sep Automation_Framework -INFO - Generated random string: NJZKi
+2025-09-20 14:51:54,693 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: buQY431
+2025-09-20 14:51:54,714 - 14 Sep Automation_Framework -INFO - Generated random number: 2889906972
+2025-09-20 14:51:54,740 - 14 Sep Automation_Framework -INFO - Generated random alphanumeric string: wurY300
+2025-09-20 14:51:55,758 - 14 Sep Automation_Framework -INFO - validating expected Message....
+2025-09-20 14:51:55,777 - 14 Sep Automation_Framework -INFO - ***** Finshied TC01_ AccountRegistrationTest ****
+2025-09-20 14:51:55,778 - 14 Sep Automation_Framework -INFO - Closing the browser
+2025-09-20 14:51:56,612 - 14 Sep Automation_Framework -INFO - Browser closed successfully
+2025-09-20 14:55:19,003 - 14 Sep Automation_Framework -INFO - Logger initialized
+2025-09-20 14:55:19,007 - 14 Sep Automation_Framework -INFO - Setting up the browser: chrome
+2025-09-20 14:55:19,007 - 14 Sep Automation_Framework -INFO - Launching Chrome browser
+2025-09-20 14:55:20,439 - 14 Sep Automation_Framework -INFO - Browser launched successfully
+2025-09-20 14:55:20,439 - 14 Sep Automation_Framework -INFO - Maximizing browser window
+2025-09-20 14:55:20,482 - 14 Sep Automation_Framework -INFO - Setting implicit wait to 20 seconds
+2025-09-20 14:55:20,491 - 14 Sep Automation_Framework -INFO - Navigating to application URL: https://tutorialsninja.com/demo/
+2025-09-20 14:55:22,079 - 14 Sep Automation_Framework -INFO - Application opened successfully
+2025-09-20 14:55:22,106 - 14 Sep Automation_Framework -INFO - Test Case: Validate Broken Links started
+2025-09-20 14:55:22,125 - 14 Sep Automation_Framework -INFO - Fetching all links and images from the homepage
+2025-09-20 14:55:22,162 - 14 Sep Automation_Framework -INFO - Total links including images found: 102
+2025-09-20 14:55:22,163 - 14 Sep Automation_Framework -INFO - Filtering active links
+2025-09-20 14:55:22,711 - 14 Sep Automation_Framework -INFO - Total active links found: 73
+2025-09-20 14:55:24,023 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-09-20 14:55:24,732 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/account
+2025-09-20 14:55:25,252 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/register
+2025-09-20 14:55:25,807 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/login
+2025-09-20 14:55:27,597 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/wishlist
+2025-09-20 14:55:28,033 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/cart
+2025-09-20 14:55:28,961 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+2025-09-20 14:55:29,475 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=common/home
+2025-09-20 14:55:29,982 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-09-20 14:55:30,514 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_26
+2025-09-20 14:55:32,438 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20_27
+2025-09-20 14:55:34,218 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+2025-09-20 14:55:35,346 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-09-20 14:55:46,245 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_46
+2025-09-20 14:56:07,556 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18_45
+2025-09-20 14:56:08,314 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+2025-09-20 14:56:13,203 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-09-20 14:56:16,352 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_29
+2025-09-20 14:56:18,494 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_28
+2025-09-20 14:56:20,895 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_30
+2025-09-20 14:56:23,552 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_31
+2025-09-20 14:56:25,079 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25_32
+2025-09-20 14:56:25,686 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+2025-09-20 14:56:26,251 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+2025-09-20 14:56:26,875 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+2025-09-20 14:56:27,355 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+2025-09-20 14:56:27,876 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+2025-09-20 14:56:28,316 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-09-20 14:56:28,790 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_43
+2025-09-20 14:56:29,251 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_44
+2025-09-20 14:56:29,669 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_47
+2025-09-20 14:56:30,155 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_48
+2025-09-20 14:56:30,571 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_49
+2025-09-20 14:56:31,011 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_50
+2025-09-20 14:56:31,526 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_51
+2025-09-20 14:56:31,982 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_52
+2025-09-20 14:56:32,343 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_53
+2025-09-20 14:56:32,781 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_54
+2025-09-20 14:56:33,211 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_55
+2025-09-20 14:56:33,640 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_56
+2025-09-20 14:56:34,121 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_38
+2025-09-20 14:56:34,773 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_37
+2025-09-20 14:56:35,297 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_39
+2025-09-20 14:56:36,036 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_40
+2025-09-20 14:56:36,482 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_41
+2025-09-20 14:56:36,900 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34_42
+2025-09-20 14:56:37,379 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+2025-09-20 14:56:37,849 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-09-20 14:56:38,268 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&path=57&product_id=49
+2025-09-20 14:56:38,666 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-09-20 14:56:39,093 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=43
+2025-09-20 14:56:39,664 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-09-20 14:56:40,418 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=40
+2025-09-20 14:56:41,038 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-09-20 14:56:41,700 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=42
+2025-09-20 14:56:42,401 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-09-20 14:56:43,143 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=product/product&product_id=30
+2025-09-20 14:56:43,830 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+2025-09-20 14:56:44,336 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+2025-09-20 14:56:44,794 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+2025-09-20 14:56:45,146 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+2025-09-20 14:56:45,556 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/contact
+2025-09-20 14:56:45,966 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=account/return/add
+2025-09-20 14:56:46,415 - 14 Sep Automation_Framework -INFO - Valid link ---> [Status code: ] URL: 200 https://tutorialsninja.com/demo/index.php?route=information/sitemap
